@@ -9,7 +9,7 @@ This project demonstrates how to use **Excel’s Scenario Manager** to compare m
 | File                    | Description                                                                    |
 | ----------------------- | ------------------------------------------------------------------------------ |
 | `Scenario_Summary.xlsx` | Excel workbook with pre-configured scenarios (Low / Mid / High budget ranges). |
-| `ScenarioSummary.jpg`   | Visual of the generated Scenario Summary report.                               |
+| `ScenarioSummary_Review.jpg`   | Visual of the generated Scenario Summary report.                               |
 | `README.md`             | Project documentation (this file).                                             |
 
 ---
@@ -59,8 +59,9 @@ To showcase how different budget allocations for furniture can be compared insta
 
 ---
 
-![Scenario Summary Screenshot](ScenarioSummary.jpg)
+![Scenario Summary Screenshot](ScenarioSummary_Review.jpg)
 
 ---
 
 👩‍💻 *Created by Sneha — Aspiring Data Analyst, passionate about turning raw numbers into actionable insights.*
+
